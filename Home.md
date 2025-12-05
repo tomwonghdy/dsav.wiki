@@ -15,6 +15,7 @@ Amo: Classes related to audio capture, playback, synthesis, and other functions.
 Vmo: Classes related to image display, camera image capture, image resizing, pixel transformation, and other functions. The image display class CvideoRender utilizes APIs provided by the RVB(www.rvb.net.cn) library for rendering/display.
 
 These library projects have certain dependencies, as follows:
+
 <img width="127" height="92" alt="image" src="https://github.com/user-attachments/assets/2dbe08d7-7ff9-4a4b-9b75-c81c67a5fa80" />
 
 The simplest DSAV media framework can be accomplished with just one media object. If multiple media objects are required to achieve a specific audio or video function, they first need to be linked together via a pair of pads. Then, the application can call the Play, Pause, or Stop interfaces of the media objects to start, pause, or stop playback accordingly.
